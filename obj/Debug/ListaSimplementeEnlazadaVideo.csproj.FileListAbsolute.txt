@@ -1,0 +1,16 @@
+C:\Users\linsy\Source\Repos\EJercicioListaEnlazadas-Video-Imagenes4\ListaSimplementeEnlazadaVideo\bin\Debug\ListaSimplementeEnlazadaVideo.exe.config
+C:\Users\linsy\Source\Repos\EJercicioListaEnlazadas-Video-Imagenes4\ListaSimplementeEnlazadaVideo\bin\Debug\ListaSimplementeEnlazadaVideo.exe
+C:\Users\linsy\Source\Repos\EJercicioListaEnlazadas-Video-Imagenes4\ListaSimplementeEnlazadaVideo\bin\Debug\ListaSimplementeEnlazadaVideo.pdb
+C:\Users\linsy\Source\Repos\EJercicioListaEnlazadas-Video-Imagenes4\ListaSimplementeEnlazadaVideo\bin\Debug\Interop.WMPLib.dll
+C:\Users\linsy\Source\Repos\EJercicioListaEnlazadas-Video-Imagenes4\ListaSimplementeEnlazadaVideo\bin\Debug\AxInterop.WMPLib.dll
+C:\Users\linsy\Source\Repos\EJercicioListaEnlazadas-Video-Imagenes4\ListaSimplementeEnlazadaVideo\obj\Debug\ListaSimplementeEnlazadaVideo.csproj.AssemblyReference.cache
+C:\Users\linsy\Source\Repos\EJercicioListaEnlazadas-Video-Imagenes4\ListaSimplementeEnlazadaVideo\obj\Debug\Interop.WMPLib.dll
+C:\Users\linsy\Source\Repos\EJercicioListaEnlazadas-Video-Imagenes4\ListaSimplementeEnlazadaVideo\obj\Debug\AxInterop.WMPLib.dll
+C:\Users\linsy\Source\Repos\EJercicioListaEnlazadas-Video-Imagenes4\ListaSimplementeEnlazadaVideo\obj\Debug\ListaSimplementeEnlazadaVideo.csproj.ResolveComReference.cache
+C:\Users\linsy\Source\Repos\EJercicioListaEnlazadas-Video-Imagenes4\ListaSimplementeEnlazadaVideo\obj\Debug\ListaSimplementeEnlazadaVideo.Form1.resources
+C:\Users\linsy\Source\Repos\EJercicioListaEnlazadas-Video-Imagenes4\ListaSimplementeEnlazadaVideo\obj\Debug\ListaSimplementeEnlazadaVideo.Properties.Resources.resources
+C:\Users\linsy\Source\Repos\EJercicioListaEnlazadas-Video-Imagenes4\ListaSimplementeEnlazadaVideo\obj\Debug\ListaSimplementeEnlazadaVideo.csproj.GenerateResource.cache
+C:\Users\linsy\Source\Repos\EJercicioListaEnlazadas-Video-Imagenes4\ListaSimplementeEnlazadaVideo\obj\Debug\ListaSimplementeEnlazadaVideo.csproj.CoreCompileInputs.cache
+C:\Users\linsy\Source\Repos\EJercicioListaEnlazadas-Video-Imagenes4\ListaSimplementeEnlazadaVideo\obj\Debug\ListaSimplementeEnlazadaVideo.exe
+C:\Users\linsy\Source\Repos\EJercicioListaEnlazadas-Video-Imagenes4\ListaSimplementeEnlazadaVideo\obj\Debug\ListaSimplementeEnlazadaVideo.pdb
+C:\Users\linsy\source\repos\EJercicioListaEnlazadas-Video-Imagenes4\ListaSimplementeEnlazadaVideo\obj\Debug\ListaSimplementeEnlazadaVideo.exe.config
